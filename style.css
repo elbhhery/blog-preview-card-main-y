@@ -1,0 +1,87 @@
+body {
+  font-family: "Figtree", sans-serif;
+  background-color: #f5d04e;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --Yellow: hsl(47, 88%, 63%);
+  --White: hsl(0, 0%, 100%);
+  --Gray-950: hsl(0, 0%, 7%);
+}
+
+.main {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  background-color: white;
+  padding: 20px;
+  border: 1px solid black;
+  border-radius: 20px;
+  box-shadow: 10px 10px 0px black;
+  width: 375px;
+}
+
+.main-img {
+  border-radius: 10px;
+}
+
+.learn {
+  background-color: hsl(47, 88%, 63%);
+  color: black;
+  padding: 5px;
+  text-align: center;
+  margin: 10px 0;
+  width: 5rem;
+  border-radius: 5px;
+}
+
+.date {
+  margin-bottom: 20px;
+}
+
+.main-heading {
+  margin-bottom: 20px;
+}
+
+.main-heading a {
+  text-decoration: none;
+  color: var(--Gray-950);
+  font-size: 23px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.main-heading a:hover {
+  color: var(--Yellow);
+}
+
+.info {
+  opacity: 0.6;
+}
+
+.avatar {
+  display: flex;
+  margin-top: 20px;
+  align-items: center;
+}
+
+.name {
+  margin-left: 15px;
+  font-weight: bold;
+}
+
+@media (max-width: 400px) {
+  .main {
+    width: 300px;
+  }
+  .main-img {
+    width: 100%;
+  }
+}
